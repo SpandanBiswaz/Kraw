@@ -1,0 +1,7 @@
+target/
+*.exe
+config.local.json
+.wrangler/
+Cargo.lock
+.DS_Store
+Thumbs.db

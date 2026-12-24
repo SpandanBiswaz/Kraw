@@ -6,7 +6,7 @@ No Tauri, no WebView2, no Electron — just GPU-accelerated native UI targeting 
 ## Features
 
 - **Edge-Docked Arrow Handle:** Subtle, always-on-top frameless handle (`WS_EX_TOOLWINDOW`, hidden from Alt+Tab and taskbar) docked by default on the **right screen edge, 40% down**. ~30% opacity when idle, brightening on hover, draggable to snap to any edge (`Left`, `Right`, `Top`, `Bottom`).
-- **Acrylic Slide-Out Drawer:** Flush dark-slate glass panel with Windows Acrylic blur (`window-vibrancy`), ease-out cubic slide animation (~180ms), and auto-hide on click outside.
+- **Acrylic Slide-Out Drawer:** Flush dark matte charcoal glass panel (`#141414` / `#1A1A1A`) with razor red (`#FF1F1F` / `#FF3D3D`) accents, Windows Acrylic blur (`window-vibrancy`), ease-out cubic slide animation (~180ms), and auto-hide on click outside.
 - **Built-in Instant Tools:**
   - **Translator:** Debounced HTTP translation via `ureq`.
   - **Calculator:** Instant offline math evaluation via `meval`.
@@ -43,7 +43,7 @@ kraw/
 
 ## Build Instructions
 
-> **Note:** Release binary compilation is intentionally held until architecture and visual review are complete.
+> **Note:** Release binary compilation is intentionally held until architecture and visual review are complete. When we build, the Windows app icon and system tray icon will use a cropped `.ico` version of [`assets/kraw-logo.jpg`](assets/kraw-logo.jpg).
 
 ```powershell
 # Debug check (Windows)

@@ -9,11 +9,12 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #14171D;
-      --surface: rgba(20, 23, 29, 0.72);
+      --bg: #141414;
+      --bg-alt: #1A1A1A;
+      --surface: rgba(26, 26, 26, 0.78);
       --border: rgba(255, 255, 255, 0.08);
-      --accent: #8B5CF6;
-      --accent-light: #A78BFA;
+      --accent: #FF1F1F;
+      --accent-light: #FF3D3D;
       --text: #F3F4F6;
       --muted: #9CA3AF;
     }
@@ -28,8 +29,8 @@
       min-height: 100vh;
       background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 80% 35%, rgba(139, 92, 246, 0.14), transparent 45%),
-        radial-gradient(circle at 15% 80%, rgba(167, 139, 250, 0.08), transparent 40%);
+        radial-gradient(circle at 80% 35%, rgba(255, 31, 31, 0.14), transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(255, 61, 61, 0.07), transparent 40%);
       color: var(--text);
       font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
       display: flex;
@@ -66,8 +67,8 @@
       font-family: "JetBrains Mono", monospace;
       font-size: 0.75rem;
       color: var(--accent-light);
-      border: 1px solid rgba(139, 92, 246, 0.35);
-      background: rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(255, 31, 31, 0.35);
+      background: rgba(255, 31, 31, 0.1);
       padding: 0.3rem 0.65rem;
       border-radius: 999px;
       margin-bottom: 1.25rem;
@@ -81,12 +82,29 @@
       box-shadow: 0 0 8px var(--accent);
     }
 
+    .hero-logo {
+      width: min(260px, 75vw);
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 1rem;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (max-width: 780px) {
+      .hero-logo {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
     h1 {
-      font-size: clamp(3rem, 6vw, 4.5rem);
+      font-size: clamp(2.4rem, 5vw, 3.25rem);
       font-weight: 700;
       letter-spacing: -0.04em;
       line-height: 1;
-      margin-bottom: 1rem;
+      margin-bottom: 0.75rem;
     }
 
     .tagline {
@@ -116,13 +134,13 @@
       padding: 0.8rem 1.4rem;
       border-radius: 8px;
       border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 0 24px rgba(139, 92, 246, 0.35);
+      box-shadow: 0 0 24px rgba(255, 31, 31, 0.35);
       transition: background 0.18s ease, transform 0.15s ease;
     }
 
     .btn-primary:hover {
       background: var(--accent-light);
-      color: #14171D;
+      color: #141414;
       transform: translateY(-1px);
     }
 
@@ -141,7 +159,7 @@
     }
 
     .btn-secondary:hover {
-      border-color: rgba(167, 139, 250, 0.45);
+      border-color: rgba(255, 61, 61, 0.45);
       background: rgba(255, 255, 255, 0.06);
     }
 
@@ -173,8 +191,8 @@
       border-radius: 14px;
       border: 1px solid var(--border);
       background:
-        linear-gradient(145deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01)),
-        #0F1116;
+        linear-gradient(145deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.008)),
+        #1A1A1A;
       overflow: hidden;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     }
@@ -196,7 +214,7 @@
       left: 0;
       right: 0;
       height: 28px;
-      background: rgba(20, 23, 29, 0.85);
+      background: rgba(20, 20, 20, 0.88);
       border-top: 1px solid var(--border);
       display: flex;
       align-items: center;
@@ -215,17 +233,17 @@
       transform: translateY(-50%);
       width: 22px;
       height: 58px;
-      border: 1px solid rgba(139, 92, 246, 0.65);
+      border: 1px solid rgba(255, 31, 31, 0.65);
       border-right: none;
       border-radius: 8px 0 0 8px;
-      background: rgba(20, 23, 29, 0.82);
+      background: rgba(26, 26, 26, 0.88);
       color: var(--accent-light);
       font-size: 1.15rem;
       cursor: pointer;
       display: grid;
       place-items: center;
       opacity: 0.45;
-      box-shadow: -4px 0 18px rgba(139, 92, 246, 0.25);
+      box-shadow: -4px 0 18px rgba(255, 31, 31, 0.25);
       transition: opacity 0.18s ease, box-shadow 0.18s ease, right 0.18s cubic-bezier(0.22, 1, 0.36, 1);
       z-index: 3;
     }
@@ -233,7 +251,7 @@
     .edge-handle:hover,
     .preview-stage.open .edge-handle {
       opacity: 1;
-      box-shadow: -6px 0 24px rgba(139, 92, 246, 0.55);
+      box-shadow: -6px 0 24px rgba(255, 31, 31, 0.55);
     }
 
     .preview-stage.open .edge-handle {
@@ -247,7 +265,7 @@
       right: 0;
       bottom: 44px;
       width: 260px;
-      background: rgba(20, 23, 29, 0.78);
+      background: rgba(20, 20, 20, 0.84);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--border);
@@ -290,8 +308,32 @@
       transition: background 0.15s ease, color 0.15s ease;
     }
 
+    .drawer-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-brand img {
+      width: 24px;
+      height: 24px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+    }
+
+    .drawer-brand span {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--text);
+    }
+
     .tab.active {
-      background: rgba(139, 92, 246, 0.25);
+      background: rgba(255, 31, 31, 0.22);
       color: var(--accent-light);
     }
 
@@ -326,8 +368,8 @@
       font-family: "JetBrains Mono", monospace;
       font-size: 0.78rem;
       color: var(--accent-light);
-      background: rgba(139, 92, 246, 0.08);
-      border: 1px solid rgba(139, 92, 246, 0.25);
+      background: rgba(255, 31, 31, 0.08);
+      border: 1px solid rgba(255, 31, 31, 0.25);
       border-radius: 6px;
       padding: 10px;
       min-height: 52px;
@@ -358,6 +400,7 @@
         <span class="badge-dot"></span>
         <span>v0.1.0 scaffold · pure Rust</span>
       </div>
+      <img class="hero-logo" src="assets/kraw-logo.jpg" alt="KRAW Logo" />
       <h1>Kraw</h1>
       <p class="tagline">Instant edge tools for Windows. Under 35 MB RAM.</p>
 
@@ -394,6 +437,10 @@
       </button>
 
       <aside class="drawer">
+        <div class="drawer-brand">
+          <img src="assets/kraw-logo.jpg" alt="Kraw mark" />
+          <span>KRAW</span>
+        </div>
         <div class="tabs" role="tablist">
           <button class="tab active" type="button" data-tab="translate">Translate</button>
           <button class="tab" type="button" data-tab="calc">Calc</button>

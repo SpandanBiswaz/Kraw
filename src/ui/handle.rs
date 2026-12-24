@@ -4,7 +4,7 @@ use eframe::egui;
 /// Tiny always-on-top edge arrow handle.
 ///
 /// - Idle opacity: ~30%
-/// - Hover opacity: 100% with purple accent glow (`#8B5CF6`)
+/// - Hover opacity: 100% with razor red accent glow (`#FF1F1F` / `#FF3D3D`)
 /// - Draggable to snap to `Left`, `Right`, `Top`, or `Bottom` edge.
 pub struct EdgeHandle {
     hovered: bool,
@@ -24,7 +24,7 @@ impl EdgeHandle {
         let mut clicked = false;
 
         let alpha = if self.hovered || self.dragging { 255 } else { 77 }; // ~30% idle
-        let accent = egui::Color32::from_rgba_unmultiplied(139, 92, 246, alpha);
+        let accent = egui::Color32::from_rgba_unmultiplied(255, 31, 31, alpha);
 
         let glyph = match config.edge {
             DockEdge::Right => "‹",
@@ -46,7 +46,7 @@ impl EdgeHandle {
                 painter.rect_filled(
                     rect,
                     egui::Rounding::same(6.0),
-                    egui::Color32::from_rgba_unmultiplied(20, 23, 29, alpha),
+                    egui::Color32::from_rgba_unmultiplied(26, 26, 26, alpha),
                 );
                 painter.rect_stroke(rect, egui::Rounding::same(6.0), egui::Stroke::new(1.0, accent));
                 painter.text(
@@ -54,7 +54,7 @@ impl EdgeHandle {
                     egui::Align2::CENTER_CENTER,
                     glyph,
                     egui::FontId::proportional(20.0),
-                    egui::Color32::from_rgba_unmultiplied(167, 139, 250, alpha),
+                    egui::Color32::from_rgba_unmultiplied(255, 61, 61, alpha),
                 );
 
                 if response.clicked() {

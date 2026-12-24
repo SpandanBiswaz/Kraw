@@ -44,9 +44,11 @@ struct KrawApp {
 
 impl KrawApp {
     fn new(cc: &eframe::CreationContext<'_>, config: KrawConfig) -> Self {
-        // Apply dark-slate visual style matching AGENTS.md tokens.
+        // Apply dark matte charcoal visual style matching AGENTS.md tokens.
         let mut visuals = egui::Visuals::dark();
-        visuals.panel_fill = egui::Color32::from_rgba_unmultiplied(20, 23, 29, 215);
+        visuals.panel_fill = egui::Color32::from_rgba_unmultiplied(20, 20, 20, 220);
+        visuals.selection.bg_fill = egui::Color32::from_rgb(255, 31, 31);
+        visuals.selection.stroke = egui::Stroke::new(1.0, egui::Color32::from_rgb(255, 61, 61));
         visuals.window_stroke = egui::Stroke::new(
             1.0,
             egui::Color32::from_rgba_unmultiplied(255, 255, 255, 20),

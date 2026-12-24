@@ -11,14 +11,16 @@
 
 | Token | Value | Usage |
 | :--- | :--- | :--- |
-| Base Surface | `#14171D` | Drawer & landing page background |
+| Base Surface | `#141414` / `#1A1A1A` | Drawer & landing page dark matte charcoal background |
 | Glass Border | `rgba(255, 255, 255, 0.08)` | `1px` crisp panel border |
-| Accent Primary | `#8B5CF6` | Active tab indicator, CTA, glow |
-| Accent Light | `#A78BFA` | Hover states, highlights, focus rings |
+| Accent Primary | `#FF1F1F` | Razor red — active tab indicator, CTA, glow |
+| Accent Light | `#FF3D3D` | Hover states, highlights, focus rings |
 | Text Primary | `#F3F4F6` | Main UI text |
 | Text Muted | `#9CA3AF` | Secondary labels, idle icons |
 | Display Font | `Space Grotesk` | Headings, wordmark, tab labels |
 | Mono Font | `JetBrains Mono` | Calculator output, timestamps, stats |
+
+> **App & Tray Icon Note:** When compiling the release build, the Windows app icon and system tray icon will use a cropped `.ico` version of `assets/kraw-logo.jpg`.
 
 ## Default Layout & Motion
 

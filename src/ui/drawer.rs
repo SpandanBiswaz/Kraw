@@ -68,7 +68,7 @@ impl DrawerPanel {
         egui::CentralPanel::default()
             .frame(
                 egui::Frame::none()
-                    .fill(egui::Color32::from_rgba_unmultiplied(20, 23, 29, 225))
+                    .fill(egui::Color32::from_rgba_unmultiplied(20, 20, 20, 230))
                     .stroke(egui::Stroke::new(
                         1.0,
                         egui::Color32::from_rgba_unmultiplied(255, 255, 255, 20),
